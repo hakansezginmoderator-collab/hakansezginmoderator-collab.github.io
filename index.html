@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hakan | Web, Bot ve Otomasyon Geliştirici</title>
+<meta name="description" content="Web siteleri, Telegram/Discord botları ve otomasyon çözümleri. Hızlı teslim, uygun fiyat.">
+<style>
+  :root{--bg:#0f1115;--card:#171a21;--line:#262b36;--text:#e8eaf0;--muted:#9aa3b2;--acc:#7c5cff;--acc2:#22c55e}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  header{padding:90px 0 60px;text-align:center}
+  header h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin-bottom:16px}
+  header h1 span{color:var(--acc)}
+  header p{color:var(--muted);font-size:1.15rem;max-width:620px;margin:0 auto 30px}
+  .btn{display:inline-block;padding:13px 24px;border-radius:10px;text-decoration:none;font-weight:600;margin:6px}
+  .btn.main{background:var(--acc);color:#fff}
+  .btn.ghost{border:1px solid var(--line)}
+  section{padding:50px 0}
+  h2{font-size:1.7rem;margin-bottom:24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .card h3{margin:8px 0}
+  .card p{color:var(--muted);font-size:.95rem}
+  .price{color:var(--acc2);font-weight:700;margin-top:12px}
+  .ico{font-size:1.8rem}
+  .steps{counter-reset:s;list-style:none}
+  .steps li{counter-increment:s;padding:10px 0 10px 50px;position:relative;color:var(--muted)}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:700}
+  .steps b{color:var(--text)}
+  .contact{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:44px 20px}
+  footer{text-align:center;color:var(--muted);padding:40px 0;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>İşinizi <span>otomatikleştiren</span><br>web siteleri ve botlar</h1>
+    <p>Küçük işletmeler ve girişimler için hızlı, temiz ve uygun fiyatlı yazılım çözümleri geliştiriyorum.</p>
+    <a class="btn main" href="#iletisim">Teklif al</a>
+    <a class="btn ghost" href="https://github.com/hakansezginmoderator-collab">GitHub projelerim</a>
+  </header>
+
+  <section id="hizmetler">
+    <h2>Hizmetler</h2>
+    <div class="grid">
+      <div class="card"><div class="ico">🌐</div><h3>Tanıtım sitesi</h3><p>Mobil uyumlu, hızlı açılan tek sayfa veya çok sayfalı site.</p><div class="price">Fiyat için yazın</div></div>
+      <div class="card"><div class="ico">🤖</div><h3>Telegram / Discord botu</h3><p>Sipariş alma, bildirim, moderasyon ve otomatik cevap botları.</p><div class="price">Fiyat için yazın</div></div>
+      <div class="card"><div class="ico">⚙️</div><h3>Otomasyon</h3><p>Tekrarlayan işlerinizi scriptlerle ve GitHub Actions ile otomatikleştirme.</p><div class="price">Fiyat için yazın</div></div>
+      <div class="card"><div class="ico">🐞</div><h3>Hata düzeltme</h3><p>Mevcut sitenizde ya da kodunuzdaki sorunların hızlıca çözülmesi.</p><div class="price">Fiyat için yazın</div></div>
+    </div>
+  </section>
+
+  <section id="urunler">
+    <h2>Hazır ürünler</h2>
+    <div class="grid">
+      <div class="card"><div class="ico">🏷️</div><h3>PR Boyut Etiketi</h3><p>Pull request'leri büyüklüğüne göre otomatik etiketleyen ücretsiz GitHub Action.</p>
+        <a class="btn ghost" href="https://github.com/hakansezginmoderator-collab/pr-boyut-etiketi">İncele</a></div>
+      <div class="card"><div class="ico">📄</div><h3>Site şablonu</h3><p>Bu sitenin aynısını kendi adınızla kullanmak ister misiniz? Hazır şablon olarak alabilirsiniz.</p>
+        <!-- Gumroad / Shopier ürün linkinizi buraya koyun -->
+        <a class="btn ghost" href="#iletisim">Satın al</a></div>
+    </div>
+  </section>
+
+  <section id="surec">
+    <h2>Nasıl çalışıyoruz?</h2>
+    <ol class="steps">
+      <li><b>İhtiyacınızı yazın.</b> Ne istediğinizi kısaca anlatın.</li>
+      <li><b>Teklif ve süre.</b> Aynı gün içinde net fiyat ve teslim tarihi veririm.</li>
+      <li><b>Geliştirme.</b> İlerlemeyi düzenli olarak paylaşırım.</li>
+      <li><b>Teslim ve destek.</b> Teslimden sonra küçük düzeltmeler ücretsizdir.</li>
+    </ol>
+  </section>
+
+  <section id="iletisim">
+    <div class="contact">
+      <h2>Projenizi konuşalım</h2>
+      <p style="color:var(--muted);margin-bottom:20px">Bana GitHub üzerinden ya da aşağıdaki platformlardan ulaşabilirsiniz.</p>
+      <!-- Kendi linklerinizi ekleyin: Bionluk, Upwork, Fiverr, e-posta vb. -->
+      <a class="btn main" href="https://github.com/hakansezginmoderator-collab">GitHub</a>
+      <a class="btn ghost" href="https://github.com/sponsors/hakansezginmoderator-collab">❤️ Sponsor ol</a>
+    </div>
+  </section>
+</div>
+<footer>© 2026 Hakan · Bu site GitHub Pages ile yayınlanmaktadır.</footer>
+</body>
+</html>
